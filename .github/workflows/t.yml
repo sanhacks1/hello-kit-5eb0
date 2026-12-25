@@ -1,4 +1,4 @@
-name: control-own-issue
+name: edit-owner-issue
 on:
   push:
     branches: [main]
